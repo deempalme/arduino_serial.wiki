@@ -1,3 +1,10 @@
+
+## Installation guide for Windows
+
+### Installing Boost
+
+The installation of boost for windows is a little more complicated. You could download the source files or binaries from [boost official page](https://www.boost.org/doc/libs/1_75_0/more/getting_started/windows.html) and compile them or run the executable (from the binaries).
+
 ## Installation guide for Ubuntu
 
 ### Installing Boost
