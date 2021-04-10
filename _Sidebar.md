@@ -8,7 +8,7 @@
   * [[(constructor)|Constructor]]
   * [[if(serial)|Serial]]
   * [[available()|Available]]
-  * [[available_for_write()|Availabel-for-write]]
+  * [[available_for_write()|Available-for-write]]
   * [[begin()|Begin]]
   * [[end()|End]]
   * [[find()|Find]]

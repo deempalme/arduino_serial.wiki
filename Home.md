@@ -13,7 +13,7 @@ This is the guide for the library:
 | [(constructor)](Constructor) | Creates the serial port object. |
 | [if(serial)](Serial) | Indicates if the specified Serial port is ready. |
 | [available()](Available) | Get the number of bytes (characters) available for reading. |
-| [available_for_write()](Availabel-for-write) | Get the number of bytes (characters) available for writing in the serial buffer without blocking the write operation. |
+| [available_for_write()](Available-for-write) | Get the number of bytes (characters) available for writing in the serial buffer without blocking the write operation. |
 | [begin()](Begin) | Opening serial communication. |
 | [end()](End) | Disables serial communication. |
 | [find()](Find) | Reads data from the serial buffer until the target is found. |
