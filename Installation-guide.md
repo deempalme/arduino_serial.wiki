@@ -24,13 +24,14 @@ add_subdirectory(<arduino_serial_path>)
 
 include_directories(${RamRodArduinoSerial_INCLUDE_DIRS})
 # or
-target_include_directories(
+target_include_directories(${PROJECT_NAME}
   PRIVATE
     ${RamRodArduinoSerial_INCLUDE_DIRS}
 )
 
-# Replace <project_name> with the actual project name
-target_link_libraries(<project_name>
+# You could replace ${PROJECT_NAME} with the actual project name, if you do, make 
+# sure it's changed in target_include_directories as well (if you are using it)
+target_link_libraries(${PROJECT_NAME}
   ${RamRodArduinoSerial_LIBRARIES}
 )
 ...
