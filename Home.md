@@ -1,4 +1,4 @@
-<img src="images/intro.gif" alt="Animated intro">
+<img src="images/logo.jpg" alt="Arduino serial">
 
 ## Introduction
 
