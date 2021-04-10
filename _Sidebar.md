@@ -3,9 +3,6 @@
 * [[Installation guide|installation-guide]]
   * [[Installation guide for ubuntu|Installation guide#installation-guide-for-ubuntu]]
     * [[Installing Boost|installation-guide#installing-boost]]
-    * [[Installing Eigen|installation-guide#installing-eigen]]
-    * [[Installing GLFW|Installation-guide#installing-glfw]]
-    * [[Installing OpenGL and graphics' drivers|Installation-guide#installing-opengl]]
   * [[Adding the library to your project|Installation-guide#adding-the-library-to-your-project]]
 * **Functions:**
   * [[(constructor)|Constructor]]
