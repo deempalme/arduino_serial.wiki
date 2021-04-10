@@ -26,4 +26,4 @@
   * [[read_string_until()|Read-string-until]]
   * [[set_timeout()|Set-timeout]]
   * [[write()|Write]]
-  * [[serail_event()|Serial-event]]
+  * [[serial_event()|Serial-event]]
