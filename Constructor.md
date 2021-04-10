@@ -22,57 +22,39 @@ ramrod::arduino::serial(const std::string &port_name,
 
 ### Parameters
 
-<table>
-  <tbody>
-    <tr>
-      <th>Data type</th>
-      <th>Variable</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td><code>const std::string&</code></td>
-      <td>port_name</td>
-      <td>Defines the port name where arduino is connected.</td>
-    </tr>
-    <tr>
-      <td><code>const unsigned int</code></td>
-      <td>rate</td>
-      <td>In bits per second (baud).</td>
-    </tr>
-    <tr>
-      <td><code>const int</code></td>
-      <td>config</td>
-      <td>Sets data, parity, and stop bits. Valid values are:<br>
-        <code>SERIAL_5N1<br>
-          SERIAL_6N1<br>
-          SERIAL_7N1<br>
-          SERIAL_8N1 (the default)<br>
-          SERIAL_5N2<br>
-          SERIAL_6N2<br>
-          SERIAL_7N2<br>
-          SERIAL_8N2<br>
-          SERIAL_5E1: even parity<br>
-          SERIAL_6E1<br>
-          SERIAL_7E1<br>
-          SERIAL_8E1<br>
-          SERIAL_5E2<br>
-          SERIAL_6E2<br>
-          SERIAL_7E2<br>
-          SERIAL_8E2<br>
-          SERIAL_5O1: odd parity<br>
-          SERIAL_6O1<br>
-          SERIAL_7O1<br>
-          SERIAL_8O1<br>
-          SERIAL_5O2<br>
-          SERIAL_6O2<br>
-          SERIAL_7O2<br>
-          SERIAL_8O2</code>
-        </td>
-    </tr>
-  </tbody>
-</table>
+| Data type | Variable | Description |
+| --- | --- | --- |
+| `const std::string&` | port_name | Defines the port name where arduino is connected. |
+| `const unsigned int` | rate | In bits per second (baud). |
+| `const int` | config | Sets data, parity, and stop bits. Valid values are: |
 
 
+```c++
+SERIAL_5N1
+SERIAL_6N1
+SERIAL_7N1
+SERIAL_8N1 (the default)
+SERIAL_5N2
+SERIAL_6N2
+SERIAL_7N2
+SERIAL_8N2
+SERIAL_5E1: even parity
+SERIAL_6E1
+SERIAL_7E1
+SERIAL_8E1
+SERIAL_5E2
+SERIAL_6E2
+SERIAL_7E2
+SERIAL_8E2
+SERIAL_5O1: odd parity
+SERIAL_6O1
+SERIAL_7O1
+SERIAL_8O1
+SERIAL_5O2
+SERIAL_6O2
+SERIAL_7O2
+SERIAL_8O2
+```
 
 ### Returns
 
