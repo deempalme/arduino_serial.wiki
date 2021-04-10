@@ -1,8 +1,10 @@
 # Table of contents
 * [[Introduction|Home]]
 * [[Installation guide|installation-guide]]
-  * [[Installation guide for ubuntu|Installation guide#installation-guide-for-ubuntu]]
+  * [[Installation guide for windows|Installation guide#installation-guide-for-windows]]
     * [[Installing Boost|installation-guide#installing-boost]]
+  * [[Installation guide for ubuntu|Installation guide#installation-guide-for-ubuntu]]
+    * [[Installing Boost|installation-guide#installing-boost-1]]
   * [[Adding the library to your project|Installation-guide#adding-the-library-to-your-project]]
 * **Functions:**
   * [[(constructor)|Constructor]]
