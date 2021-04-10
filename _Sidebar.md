@@ -8,6 +8,7 @@
     * [[Installing OpenGL and graphics' drivers|Installation-guide#installing-opengl]]
   * [[Adding the library to your project|Installation-guide#adding-the-library-to-your-project]]
 * **Functions:**
+  * [[(constructor)|Constructor]]
   * [[if(serial)|Serial]]
   * [[available()|Available]]
   * [[available_for_write()|Availabel-for-write]]
