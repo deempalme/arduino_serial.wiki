@@ -4,7 +4,7 @@
 
 **Arduino serial** is a multi-platform library to communicate to arduino devices throught the serial port using the same function's names and code structure.
 
-You should read the <a href="Installation guide">installation guide</a> to setup all the necessary libraries and get your Visualizer ready to run.
+You should read the <a href="Installation guide">installation guide</a> to setup all the necessary libraries and get your serial communication ready to run.
 
 This is the guide for the library:
 
