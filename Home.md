@@ -2,9 +2,7 @@
 
 ## Introduction
 
-**Arduino serial** is a multi-platform library to communicate to arduino devices throught the serial port
-
- graphical visualizer based on OpenGL, GLSL and GLFW. It was developed performance-wise and it should achieve maximum performance peak if a multi-core processor and Graphics Card are available in your system. This current version only supports configuration through code.
+**Arduino serial** is a multi-platform library to communicate to arduino devices throught the serial port using the same function's names and code structure.
 
 You should read the <a href="Installation guide">installation guide</a> to setup all the necessary libraries and get your Visualizer ready to run.
 
