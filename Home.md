@@ -17,7 +17,7 @@ This is the guide for the library:
 | [begin()](Begin) | Opening serial communication. |
 | [end()](End) | Disables serial communication. |
 | [find()](Find) | Reads data from the serial buffer until the target is found. |
-| [find_until(Find-until)](Find-until) | Reads data from the serial buffer until the target is found. |
+| [find_until()](Find-until) | Reads data from the serial buffer until the target is found. |
 | [flush()](Flush) | Waits for the transmission of outgoing serial data to complete. |
 | [parse_float()](Parse-float) |  |
 | [parse_int()](Parse-int) |  |
